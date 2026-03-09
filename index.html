@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiperpersonalización Saludsa · Eduardo Izurieta</title>
+  <style>
+    :root {
+      font-family: "Space Grotesk", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color-scheme: light;
+      --azul: #081c3b;
+      --rojo: #c21f30;
+      --dorado: #f7b733;
+      --gris: #f4f6fb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--gris); color: #111; line-height: 1.6; }
+    header {
+      background: radial-gradient(circle at top left, rgba(199,31,48,0.85), rgba(8,28,59,0.95));
+      color: #fff;
+      padding: clamp(2.5rem, 8vw, 5rem) clamp(1.5rem, 8vw, 8rem);
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=70') center/cover;
+      opacity: 0.16;
+      mix-blend-mode: screen;
+    }
+    header > div { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.2rem); margin: 0 0 0.5rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); margin: 0 0 1rem; color: var(--azul); text-transform: uppercase; letter-spacing: 0.08em; }
+    h3 { font-size: 1.4rem; color: var(--rojo); margin-bottom: 0.8rem; }
+    .chip { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 1rem; border-radius: 999px; background: rgba(255,255,255,0.15); text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.75rem; }
+    main { max-width: 1100px; margin: clamp(2rem, 5vw, 4rem) auto; padding: 0 clamp(1rem, 6vw, 4rem) 4rem; display: flex; flex-direction: column; gap: 2.5rem; }
+    section { background: #fff; border-radius: 20px; padding: clamp(1.5rem, 4vw, 3rem); box-shadow: 0 20px 50px rgba(8,28,59,0.08); }
+    .grid { display: grid; gap: 1.5rem; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { border: 1px solid rgba(8,28,59,0.08); border-radius: 16px; padding: 1.25rem 1.5rem; background: #fcfdff; }
+    .badge { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.9rem; border-radius: 999px; background: rgba(8,28,59,0.08); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--azul); }
+    ul { padding-left: 1.1rem; margin: 0.5rem 0 0; }
+    li { margin: 0.4rem 0; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .pricing-card { border: 2px solid rgba(8,28,59,0.1); border-radius: 18px; padding: 1.8rem; background: linear-gradient(180deg, #fff, #f7f9ff); position: relative; overflow: hidden; }
+    .pricing-card.highlight { border-color: var(--rojo); box-shadow: 0 25px 55px rgba(194,31,48,0.15); }
+    .price { font-size: 2.2rem; font-weight: 700; color: var(--rojo); margin: 0.8rem 0 0.4rem; }
+    .cta {
+      text-align: center;
+      padding: 2.5rem;
+      background: radial-gradient(circle at top, rgba(247,183,51,0.25), rgba(8,28,59,0.9));
+      color: #fff;
+      border-radius: 26px;
+    }
+    .cta p { margin-bottom: 1.2rem; font-size: 1.05rem; }
+    .cta a { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.75rem 1.8rem; border-radius: 999px; background: #fff; color: var(--azul); font-weight: 700; text-decoration: none; letter-spacing: 0.05em; }
+    @media (max-width: 640px) {
+      header { padding: 3rem 1.25rem; }
+      .pricing-card { padding: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="chip">Executive dossier · interno Saludsa</div>
+      <h1>Eduardo Izurieta</h1>
+      <p>CEO – Presidente Ejecutivo de Saludsa · 35+ años impulsando seguros inteligentes.<br>Propuesta hiperpersonalizada para su propia protección y como vitrina del modelo Experience + Vitality.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Perfil & Insight</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="badge">Contexto Forbes 2024</span>
+          <p>Empresa con US$ 207M en ventas, 1.300 colaboradores y 500K clientes. En su rol de Presidente Ejecutivo y accionista, lidera la expansión internacional de Vitality y Experience, con visión “cero excusas”.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Estilo de vida</span>
+          <p>Golfista, jugador de pádel y viajero frecuente. Busca métricas de bienestar, second opinions internacionales y experiencias premium coherentes con la promesa de marca.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Arquitectura del plan</h2>
+      <p>Integramos los dos activos estrella de Saludsa (Vitality + Experience) en un bundle que el propio CEO puede usar como caso vivo ante clientes e inversionistas.</p>
+      <div class="pricing">
+        <div class="pricing-card">
+          <h3>Vitality Global VIP</h3>
+          <p>Prevención + performance para Eduardo y cónyuge.</p>
+          <p class="price">USD 585 / mes</p>
+          <ul>
+            <li>USD 2M de cobertura mundial en clínicas top LatAm + España.</li>
+            <li>Suite ejecutiva, reembolso en 48h y concierge médico 24/7.</li>
+            <li>12 chequeos anuales + wearables conectados a Vitality.</li>
+            <li>Coach deportivo orientado a golf/pádel y metas VO₂.</li>
+          </ul>
+        </div>
+        <div class="pricing-card highlight">
+          <h3>Experience+ Elite (Familia)</h3>
+          <p>Cobertura integral para núcleo familiar + dependientes.</p>
+          <p class="price">USD 830 / mes</p>
+          <ul>
+            <li>USD 5M global, acceso Cleveland Clinic, Navarra, Houston Methodist.</li>
+            <li>Second opinion con IA + trasplantes/onco 100% cubiertos.</li>
+            <li>LifeCare para personal clave (drivers, asistentes, niñera).</li>
+            <li>Travel upgrade: salas VIP, seguro de cancelación y cobertura en viajes corporativos.</li>
+          </ul>
+        </div>
+      </div>
+      <p style="font-size:0.9rem;color:#555;margin-top:1rem;">*Primas referenciales calculadas con tarifas Experience/Vitality, Quito, sin preexistencias registradas. Ajustables tras cuestionario médico y edades exactas.</p>
+    </section>
+
+    <section>
+      <h2>Beneficios diferenciales</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Showcase interno</h3>
+          <ul>
+            <li>Eduardo como “usuario cero” del bundle Experience + Vitality.</li>
+            <li>Dashboard en tiempo real para demos con directorios y medios.</li>
+            <li>Storytelling coherente con la expansión a LatAm/España.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Innovación + lifestyle</h3>
+          <ul>
+            <li>Integración con dispositivos de golf/pádel (swing analyzer, Whoop, Garmin).</li>
+            <li>Retos mensuales Vitality con el C-Level para promover cultura “cero excusas”.</li>
+            <li>Acceso a Experience Labs: experiencias curated en eventos globales (Davos, Web Summit, PGA).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Roadmap de activación</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Semana 1</h3>
+          <ul>
+            <li>Declaración médica digital y carga de estilo de vida.</li>
+            <li>Agendamiento de chequeo ejecutivo + coach Vitality.</li>
+            <li>Entrega de welcome kit Experience en oficina Puembo.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Semana 2-4</h3>
+          <ul>
+            <li>Configuración dashboard “Eduardo Live Experience”.</li>
+            <li>Sesión de storytelling con Brand/Comms para prensa.</li>
+            <li>Activación piloto con comité ejecutivo (reto Vitality + LifeCare).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Listo para activar</h2>
+      <p>Coordinemos la firma digital de ambas pólizas y una sesión privada para mostrar el bundle como caso insignia en la próxima junta directiva.</p>
+      <a href="https://wa.me/593999793094?text=Activa%20Plan%20Eduardo" target="_blank" rel="noopener">Agendar sesión</a>
+    </section>
+  </main>
+</body>
+</html>
